@@ -1,0 +1,14 @@
+{
+  "name": "automations-snapchat-ads-skills",
+  "description": "Snapchat Ads – Automations.app",
+  "owner": {
+    "name": "Automations.app"
+  },
+  "plugins": [
+    {
+      "name": "snapchat-ads-skills",
+      "source": "./",
+      "description": "12 Snapchat Ads skills for campaign planning, vertical creative, targeting, pacing, Snap Pixel and Conversions API QA, reporting, testing, and optimization."
+    }
+  ]
+}
